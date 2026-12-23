@@ -1,0 +1,180 @@
+{
+  "ok": true,
+  "source": "drive_sync_feed",
+  "syncedAt": "2026-12-23T16:38:08.072Z",
+  "bridgeFolderId": "1AB2XHaBawzFakeVhjIpskLkWfH7EmuRU",
+  "projectFolderId": "1KFCxDj2ByZrykveu-HlyEMtTlYk-Iqpq",
+  "bridgeFiles": [
+    {
+      "id": "1ywRxSiH0FKA24b3fkHwdqHyxg61HXwx6",
+      "name": "antigravity_to_neon.json",
+      "modifiedTime": "2026-12-23T16:37:41.675Z",
+      "size": 3312
+    },
+    {
+      "id": "1mWW-p_Bp4knmeXL290LcfGKdQprXN2MW",
+      "name": "EP04_15s_Trailer_Job.json",
+      "modifiedTime": "2026-12-23T14:18:13.709Z",
+      "size": 4385
+    },
+    {
+      "id": "1a-sEgnQzRNumhTymJTlP2hjU7lYy_i5K",
+      "name": "neon_to_antigravity.json",
+      "modifiedTime": "2026-12-23T14:11:12.185Z",
+      "size": 1055
+    }
+  ],
+  "episodes": [
+    {
+      "id": "ep_drive_EP04_TRAILER_15S",
+      "projectId": "proj_guardian_cats",
+      "code": "EP.04 • TEASER (15s)",
+      "titleEn": "Where the Heavy Hours Come to Rest (15s Official Trailer)",
+      "titleTh": "ที่พักพิงของโมงยามอันหนักอึ้ง (ตัวอย่าง 15 วินาที)",
+      "statusLabel": "พร้อมตรวจอนุมัติ (15s จาก Neon)",
+      "statusStage": "ready",
+      "settingAndWeather": "ห้องเช่าแคบกลางเมืองคืนฝนตก (Urban Studio Apartment)",
+      "humanAndTrauma": "หญิงวัยทำงานหมดไฟจากความเหนื่อยล้าสะสม",
+      "catBreedAndPersonality": "แมวส้มอ้วนจ้ำม่ำกวนๆ หน้าตาย แต่ใจดีมาก",
+      "signatureAura": "ออร่าแรงโน้มถ่วงสุริยันสีทองน้ำผึ้งรอบขนส้ม (Solar Gravity)",
+      "microGimmick": "ละอองทองและหยดน้ำจิ๋วที่ลอยโคจรรอบตัวดุจดาวเคราะห์น้อย",
+      "threatAndSymbolism": "ยักษ์ศิลาเข็มนาฬิกา (Clockwork Stone Colossus — น้ำหนักของโมงยามและเดดไลน์)",
+      "combatStyle": "คุมแรงโน้มถ่วง ลอยตัวปัดฟันเฟืองยักษ์ และสลายนาฬิกาศิลาเป็นฝนละอองทองทั่วฟ้า",
+      "endingResolution": "ไม่รู้เรื่อง ตื่นมาตัวเบาหัวเราะเอ็นดูแมวนอนหงายพุงทับกองงาน (ไม่มีน้ำตา)",
+      "toneNotes": "เหนื่อยล้าสะสม → โล่งใจหัวเราะเอ็นดู (No-tears uplifting comedy warmth)",
+      "hooks": {
+        "beat1": "Burnout Hook & Cat Deadpan Awakening",
+        "beat2": "Clockwork Stone Colossus Entrance vs. One-Paw Solar Gravity Block",
+        "beat3": "3 AM Zoomies Pinball into Solar Horizon Supernova Drop",
+        "beat4": "Sunlit Morning Belly-Up Hug Payoff"
+      },
+      "musicPlan": "Rain and sub-bass gravity thud (0:00-0:03) -> ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime (0:03-0:07) -> explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer (0:07-0:12) -> bright breezy morning acoustic guitar and warm final piano chord (0:12-0:15).",
+      "epilogueVerseEn": "The heaviest hours lose their weight,\nwhere a warm belly claims the quietest desk.",
+      "epilogueFont": "Playfair Display SemiBold Italic",
+      "epilogueColor": "#FFE29A",
+      "epilogueGlow": "#F59E0B",
+      "epilogueAnimation": "float-center",
+      "isSpecial": false,
+      "specialGreeting": "",
+      "storyboards": {
+        "sb01": "./drive-assets/1KpJ9Bk0eh-eR8Tu8uIIzPEDa9niT6O4N.jpg",
+        "sb02": "./drive-assets/1kddQ0FeVYvbOrvTHFdPHLcoT6p8YT0YQ.jpg",
+        "sb03": "./drive-assets/1C-ro6Z3gb9DbkYiIZbFXf33ACEDQQMk4.jpg",
+        "sb04": "./drive-assets/1s89aPrStMZ9NO8qix2rvPdeYrOqPZEMv.jpg",
+        "cover": ""
+      },
+      "fbCaptionEn": "Some nights feel heavier than the clock can hold.\nBy morning, only warm golden fur rests upon the pile of work.",
+      "fbCaptionTh": "บางค่ำคืนหนักอึ้งเกินกว่าเข็มนาฬิกาจะแบกรับไหว\nแต่พอรุ่งเช้า กลับมีเพียงพุงอุ่นๆ สีส้มนอนทับกองงานไว้แทนความเหนื่อยล้า",
+      "pinnedComment": "Follow Ordinary Days Studio for the next Guardian Cats tale.\nกดติดตามเพจ Ordinary Days Studio เพื่อรอชมตอนต่อไปนะครับ",
+      "hashtags": [
+        "#thaianimation",
+        "#catstory",
+        "#animation",
+        "#cats",
+        "#catlover",
+        "#emotionalstory",
+        "#shortfilm",
+        "#anime"
+      ],
+      "targetDurationSec": 15,
+      "customDetails": [],
+      "clipRevisions": [],
+      "masterPrompt": "Modern Japanese theatrical 2D anime trailer masterpiece using the locked 4-pillar visual formula—Makoto Shinkai / CoMix Wave crisp fine ink linework, intense dual rim-lighting, glossy reflections, and shallow bokeh, Studio Ghibli cozy lived-in urban warmth, Frieren refined celestial magic, and ufotable-grade ultra-fluid sakuga combat VFX, vertical 9:16 composition, zero dialogue, no subtitles, no on-screen text.\n\n[0:00-0:03] BURNOUT HOOK: Inside a rainy night Japanese 1K apartment, an exhausted late-20s woman in a cream knit cardigan slumps face-down asleep on her cluttered low desk (paperwork stacks, laptop with sticky notes, cold coffee mug). An unseen crushing supernatural weight slams down, making her dark coffee ripple violently and cracking the wooden tabletop. On the blue cushion beside her, her wonderfully chubby orange ginger tabby cat (100% natural feline form, no outfits) snaps its sleepy eyes wide open with a flash of molten solar gold and gives a hilariously unimpressed deadpan blink.\n\n[0:03-0:07] BOSS ENTRANCE VS. ONE-PAW BLOCK: Raindrops freeze mid-air outside the balcony glass as the ceiling twists open into a bronze Roman-numeral clockwork rift. The monumental Clockwork Stone Colossus (obsidian sundial helm, spinning Roman halo, orbiting crimson hourglasses, twin serrated clock-hand greatswords) drops a blazing basalt deadline slab toward her—only for the chubby orange cat to lazily hop onto the table and halt the massive falling slab dead mid-air on ONE plump orange paw, erupting in blazing ufotable molten-gold Solar Gravity astrolabe rings and golden lightning sparks.\n\n[0:07-0:12] SAKUGA CLIMAX MONTAGE: Flash-cut to a crumbling clockwork stone cathedral floating above a burning amber sunset cloud sea. The chubby orange cat does a comical pre-pounce butt-wiggle, then explodes into blinding '3 AM cat zoomies' pinball speed—ricocheting through dozens of golden Solar Gravity portal rings around the staggering Colossus—before curling into a deadpan miniature golden sun and plunging straight through the titan in a breathtaking volumetric Solar Horizon Supernova Drop that shatters the entire Colossus into a glittering ocean of weightless golden hourglass sand!\n\n[0:12-0:15] HEARTWARMING MORNING PAYOFF: Seamless golden sunrise transition back to the sunlit 1K apartment. The young woman wakes up stretching with pure lighthearted relief and zero tears, bursting into a bright warm laugh as she hugs her goofy chubby orange tabby cat sprawled belly-up fast asleep across her paperwork.\n\nAudio: Rain and sub-bass gravity thud (0:00-0:03) -> ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime (0:03-0:07) -> explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer (0:07-0:12) -> bright breezy morning acoustic guitar and warm final piano chord (0:12-0:15).",
+      "driveSourceId": "1mWW-p_Bp4knmeXL290LcfGKdQprXN2MW",
+      "driveSourceKey": "EP04_TRAILER_15S",
+      "driveSourceFileName": "EP04_15s_Trailer_Job.json",
+      "driveFolderId": "1KwHVU5V7I0Vr45fzommwskkmrzycGxrh",
+      "productionDocId": "1h6WZPUmCvHultdOhTWq0Iqdt2Ozbt4gViGdeHx6up6w",
+      "firstFrameFileId": "1KpJ9Bk0eh-eR8Tu8uIIzPEDa9niT6O4N",
+      "firstFrameFilename": "EP04_V3_SB_01_Opening_Hook.jpg",
+      "driveModifiedTime": "2026-12-23T14:18:13.709Z",
+      "syncedFromDrive": true,
+      "jobType": "episode_trailer_15s",
+      "endCardEnabled": true,
+      "endCardDurationSec": 10,
+      "endCardBgFileId": "",
+      "endCardBgUrl": "./drive-assets/1s89aPrStMZ9NO8qix2rvPdeYrOqPZEMv.jpg",
+      "endingMusicFileId": "",
+      "endingMusicFilename": "",
+      "endingMusicUrl": "",
+      "storyboardFileIds": [],
+      "approvalState": {},
+      "createdAt": "2026-12-23T16:38:09.063Z",
+      "updatedAt": "2026-12-23T16:38:09.063Z"
+    }
+  ],
+  "sequences": [
+    {
+      "id": "seq_drive_EP04_TRAILER_15S",
+      "projectId": "proj_guardian_cats",
+      "episodeId": "ep_drive_EP04_TRAILER_15S",
+      "episodeCode": "EP.04 • TEASER (15s)",
+      "sceneCode": "TEASER (15s)",
+      "sequenceRole": "custom",
+      "sequenceOrder": 0,
+      "title": "EP.04 • TEASER (15s) — Official Trailer (First Frame Locked)",
+      "status": "keyframes_ready",
+      "styleProfileId": "style_gc_4pillar",
+      "castIds": [
+        "gc_char_ep04_cat",
+        "gc_boss_ep04_colossus"
+      ],
+      "locationId": "gc_loc_ep04_apt",
+      "propIds": [],
+      "targetModel": "kling-4.5-preview",
+      "promptMode": "precision",
+      "durationSec": 15,
+      "aspectRatio": "9:16",
+      "firstFrameUrl": "./drive-assets/1KpJ9Bk0eh-eR8Tu8uIIzPEDa9niT6O4N.jpg",
+      "lastFrameUrl": "",
+      "shots": [
+        {
+          "id": "shot_drv_EP04_TRAILER_15S_1",
+          "order": 1,
+          "startSec": 0,
+          "endSec": 3,
+          "camera": "Burnout Hook & Cat Deadpan Awakening",
+          "action": "BURNOUT HOOK: Inside a rainy night Japanese 1K apartment, an exhausted late-20s woman in a cream knit cardigan slumps face-down asleep on her cluttered low desk (paperwork stacks, laptop with sticky notes, cold coffee mug). An unseen crushing supernatural weight slams down, making her dark coffee ripple violently and cracking the wooden tabletop. On the blue cushion beside her, her wonderfully chubby orange ginger tabby cat (100% natural feline form, no outfits) snaps its sleepy eyes wide open with a flash of molten solar gold and gives a hilariously unimpressed deadpan blink.",
+          "audioCue": "Rain and sub-bass gravity thud"
+        },
+        {
+          "id": "shot_drv_EP04_TRAILER_15S_2",
+          "order": 2,
+          "startSec": 3,
+          "endSec": 7,
+          "camera": "Clockwork Stone Colossus Entrance vs. One-Paw Solar Gravity Block",
+          "action": "BOSS ENTRANCE VS. ONE-PAW BLOCK: Raindrops freeze mid-air outside the balcony glass as the ceiling twists open into a bronze Roman-numeral clockwork rift. The monumental Clockwork Stone Colossus (obsidian sundial helm, spinning Roman halo, orbiting crimson hourglasses, twin serrated clock-hand greatswords) drops a blazing basalt deadline slab toward her—only for the chubby orange cat to lazily hop onto the table and halt the massive falling slab dead mid-air on ONE plump orange paw, erupting in blazing ufotable molten-gold Solar Gravity astrolabe rings and golden lightning sparks.",
+          "audioCue": "ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime"
+        },
+        {
+          "id": "shot_drv_EP04_TRAILER_15S_3",
+          "order": 3,
+          "startSec": 7,
+          "endSec": 12,
+          "camera": "3 AM Zoomies Pinball into Solar Horizon Supernova Drop",
+          "action": "SAKUGA CLIMAX MONTAGE: Flash-cut to a crumbling clockwork stone cathedral floating above a burning amber sunset cloud sea. The chubby orange cat does a comical pre-pounce butt-wiggle, then explodes into blinding '3 AM cat zoomies' pinball speed—ricocheting through dozens of golden Solar Gravity portal rings around the staggering Colossus—before curling into a deadpan miniature golden sun and plunging straight through the titan in a breathtaking volumetric Solar Horizon Supernova Drop that shatters the entire Colossus into a glittering ocean of weightless golden hourglass sand!",
+          "audioCue": "explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer"
+        },
+        {
+          "id": "shot_drv_EP04_TRAILER_15S_4",
+          "order": 4,
+          "startSec": 12,
+          "endSec": 15,
+          "camera": "Sunlit Morning Belly-Up Hug Payoff",
+          "action": "HEARTWARMING MORNING PAYOFF: Seamless golden sunrise transition back to the sunlit 1K apartment. The young woman wakes up stretching with pure lighthearted relief and zero tears, bursting into a bright warm laugh as she hugs her goofy chubby orange tabby cat sprawled belly-up fast asleep across her paperwork.",
+          "audioCue": "bright breezy morning acoustic guitar and warm final piano chord ."
+        }
+      ],
+      "audioStrategy": "native_first",
+      "dialogues": [],
+      "bgmCue": "Rain and sub-bass gravity thud (0:00-0:03) -> ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime (0:03-0:07) -> explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer (0:07-0:12) -> bright breezy morning acoustic guitar and warm final piano chord (0:12-0:15).",
+      "sfxCues": [
+        "Drive synced master prompt"
+      ],
+      "compiledPrompt": "Modern Japanese theatrical 2D anime trailer masterpiece using the locked 4-pillar visual formula—Makoto Shinkai / CoMix Wave crisp fine ink linework, intense dual rim-lighting, glossy reflections, and shallow bokeh, Studio Ghibli cozy lived-in urban warmth, Frieren refined celestial magic, and ufotable-grade ultra-fluid sakuga combat VFX, vertical 9:16 composition, zero dialogue, no subtitles, no on-screen text.\n\n[0:00-0:03] BURNOUT HOOK: Inside a rainy night Japanese 1K apartment, an exhausted late-20s woman in a cream knit cardigan slumps face-down asleep on her cluttered low desk (paperwork stacks, laptop with sticky notes, cold coffee mug). An unseen crushing supernatural weight slams down, making her dark coffee ripple violently and cracking the wooden tabletop. On the blue cushion beside her, her wonderfully chubby orange ginger tabby cat (100% natural feline form, no outfits) snaps its sleepy eyes wide open with a flash of molten solar gold and gives a hilariously unimpressed deadpan blink.\n\n[0:03-0:07] BOSS ENTRANCE VS. ONE-PAW BLOCK: Raindrops freeze mid-air outside the balcony glass as the ceiling twists open into a bronze Roman-numeral clockwork rift. The monumental Clockwork Stone Colossus (obsidian sundial helm, spinning Roman halo, orbiting crimson hourglasses, twin serrated clock-hand greatswords) drops a blazing basalt deadline slab toward her—only for the chubby orange cat to lazily hop onto the table and halt the massive falling slab dead mid-air on ONE plump orange paw, erupting in blazing ufotable molten-gold Solar Gravity astrolabe rings and golden lightning sparks.\n\n[0:07-0:12] SAKUGA CLIMAX MONTAGE: Flash-cut to a crumbling clockwork stone cathedral floating above a burning amber sunset cloud sea. The chubby orange cat does a comical pre-pounce butt-wiggle, then explodes into blinding '3 AM cat zoomies' pinball speed—ricocheting through dozens of golden Solar Gravity portal rings around the staggering Colossus—before curling into a deadpan miniature golden sun and plunging straight through the titan in a breathtaking volumetric Solar Horizon Supernova Drop that shatters the entire Colossus into a glittering ocean of weightless golden hourglass sand!\n\n[0:12-0:15] HEARTWARMING MORNING PAYOFF: Seamless golden sunrise transition back to the sunlit 1K apartment. The young woman wakes up stretching with pure lighthearted relief and zero tears, bursting into a bright warm laugh as she hugs her goofy chubby orange tabby cat sprawled belly-up fast asleep across her paperwork.\n\nAudio: Rain and sub-bass gravity thud (0:00-0:03) -> ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime (0:03-0:07) -> explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer (0:07-0:12) -> bright breezy morning acoustic guitar and warm final piano chord (0:12-0:15).",
+      "createdAt": "2026-12-23T16:38:09.063Z",
+      "updatedAt": "2026-12-23T16:38:09.063Z"
+    }
+  ],
+  "enrichedEpisodes": []
+}

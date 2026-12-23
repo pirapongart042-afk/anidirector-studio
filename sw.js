@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anidirector-nexus-20261223-141330';
+const CACHE_NAME = 'anidirector-nexus-20261223-163206';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -38,6 +38,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.pathname.startsWith('/api/')) return;
   if (url.pathname.endsWith('/version.json')) return;
+  if (url.pathname.endsWith('/drive-sync-feed.json')) return;
   if (url.origin !== self.location.origin) return;
 
   const isHtmlOrShim =

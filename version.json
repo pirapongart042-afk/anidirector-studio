@@ -1,11 +1,11 @@
 {
-  "version": "3.5.0",
-  "buildId": "20261223-141330",
-  "releasedAt": "2026-12-23T14:13:30.557Z",
+  "version": "3.6.0",
+  "buildId": "20261223-163206",
+  "releasedAt": "2026-12-23T16:32:06.710Z",
   "highlights": [
-    "รองรับคีย์ Gemini AQ. จาก Google AI Studio เต็มรูปแบบ + สลับรุ่นสำรองอัตโนมัติเมื่อเจอ 503 / 429 / เกิน 20 วินาที",
-    "กรองเฉพาะโมเดลแชท (ตัด TTS / Image / รุ่นเลิกใช้) เพื่อความเร็วและเสถียรสูงสุด",
-    "ระบบป๊อปอัปแจ้งเตือนอัปเดตแอพมือถืออัตโนมัติ ไม่ต้องกดลิงก์ใหม่จากแชท",
-    "หน้าเปิดลูกแก้ว Living Nexus แบบ System Reference + เอฟเฟกต์ & เสียงเปลี่ยนขั้นตอน"
+    "ปุ่ม \"📥 รับแพ็กเกจงานจาก Gemini Neon\" บน Header & หน้าหลัก ดึง EP.04 • TEASER (15s) + ภาพ/เสียงจาก Google Drive อัตโนมัติ",
+    "Director Approval Stepper 5 ขั้น: กดอนุมัติทีละขั้นพร้อมซิงก์สถานะ & Drive File ID กลับลง antigravity_to_neon.json",
+    "กฎ Canon ข้อที่ 9 เตือนห้ามใช้ shatter / disintegrate / destroy ในช็อตกลางเรื่อง + Auto-Stop Cloud GPU หลังอัปโหลด",
+    "โหมด Dedicated End Card (8–15 วิ) + FFmpeg acrossfade & loudnorm + ปุ่มลบตอนพร้อมยืนยัน 2 ชั้น + XMAS Special 100%"
   ]
 }
