@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AniDirector OS — Guardian Cats Living Nexus Studio</title>
+    <meta name="theme-color" content="#03060C" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="AniDirector" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,300;1,600&family=EB+Garamond:ital@0;1&family=Great+Vibes&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-DplyCLN7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ChMHrMVZ.css">
+  </head>
+  <body class="bg-[#03060C] text-slate-100 antialiased selection:bg-[#8AD8E8]/30 selection:text-[#DDF6FB]">
+    <div id="root"></div>
+    <script src="./standalone-shim.js"></script>
+    <script>
+      if ('serviceWorker' in navigator && !location.protocol.startsWith('file')) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        });
+      }
+    </script>
+  </body>
+</html>

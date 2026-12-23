@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="iceGlow" cx="38%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#8AD8E8" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#04070E" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="62%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#E4C08E" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#04070E" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#04070E" />
+  <rect width="512" height="512" rx="112" fill="url(#iceGlow)" />
+  <rect width="512" height="512" rx="112" fill="url(#goldGlow)" />
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="none" stroke="#8AD8E8" stroke-opacity="0.22" stroke-width="3" />
+  <ellipse cx="256" cy="256" rx="190" ry="112" fill="none" stroke="#8AD8E8" stroke-opacity="0.86" stroke-width="7" transform="rotate(-26 256 256)" />
+  <ellipse cx="256" cy="256" rx="184" ry="108" fill="none" stroke="#E4C08E" stroke-opacity="0.88" stroke-width="7" transform="rotate(32 256 256)" />
+  <circle cx="256" cy="256" r="142" fill="none" stroke="#8AD8E8" stroke-opacity="0.35" stroke-width="3.5" stroke-dasharray="14 10" />
+  <circle cx="424" cy="200" r="11" fill="#F4D7AD" />
+  <circle cx="92" cy="316" r="10" fill="#8AD8E8" />
+  <polygon points="193,246 197,168 244,206" fill="#060C18" stroke="#E4C08E" stroke-width="5.5" stroke-linejoin="round" />
+  <polygon points="319,246 315,168 268,206" fill="#060C18" stroke="#8AD8E8" stroke-width="5.5" stroke-linejoin="round" />
+  <ellipse cx="256" cy="260" rx="69" ry="61" fill="#060C18" stroke="#E4C08E" stroke-width="5.5" />
+  <ellipse cx="227" cy="260" rx="19" ry="12" fill="#8AD8E8" />
+  <ellipse cx="285" cy="260" rx="19" ry="12" fill="#F4D7AD" />
+  <circle cx="223" cy="256" r="4" fill="#ffffff" />
+  <circle cx="281" cy="256" r="4" fill="#ffffff" />
+  <path d="M256 220 L259 228 L267 231 L259 234 L256 242 L253 234 L245 231 L253 228 Z" fill="#F4D7AD" />
+</svg>
