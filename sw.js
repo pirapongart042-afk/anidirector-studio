@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anidirector-nexus-v1';
+const CACHE_NAME = 'anidirector-nexus-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -33,6 +33,30 @@ self.addEventListener('fetch', (event) => {
   if (url.pathname.startsWith('/api/')) return;
   if (url.origin !== self.location.origin) return;
 
+  const isHtmlOrShim =
+    req.mode === 'navigate' ||
+    url.pathname.endsWith('/') ||
+    url.pathname.endsWith('/index.html') ||
+    url.pathname.endsWith('/standalone-shim.js') ||
+    url.pathname.endsWith('/manifest.webmanifest');
+
+  if (isHtmlOrShim) {
+    // Network-first so mobile home-screen users immediately get new releases
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req).then((c) => c || caches.match('./index.html')))
+    );
+    return;
+  }
+
+  // Immutable hashed assets & icons: cache-first with background refresh
   event.respondWith(
     caches.match(req).then((cached) => {
       const fetchPromise = fetch(req)
@@ -43,7 +67,7 @@ self.addEventListener('fetch', (event) => {
           }
           return res;
         })
-        .catch(() => cached || caches.match('./index.html'));
+        .catch(() => cached);
       return cached || fetchPromise;
     })
   );
