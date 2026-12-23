@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anidirector-nexus-v3';
+const CACHE_NAME = 'anidirector-nexus-20261223-141330';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -26,11 +26,18 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') {
+    self.skipWaiting();
+  }
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.pathname.startsWith('/api/')) return;
+  if (url.pathname.endsWith('/version.json')) return;
   if (url.origin !== self.location.origin) return;
 
   const isHtmlOrShim =
@@ -41,7 +48,6 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('/manifest.webmanifest');
 
   if (isHtmlOrShim) {
-    // Network-first so mobile home-screen users immediately get new releases
     event.respondWith(
       fetch(req)
         .then((res) => {
@@ -56,7 +62,6 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Immutable hashed assets & icons: cache-first with background refresh
   event.respondWith(
     caches.match(req).then((cached) => {
       const fetchPromise = fetch(req)
