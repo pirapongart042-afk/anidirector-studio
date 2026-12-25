@@ -1,11 +1,11 @@
 {
-  "version": "4.3.1",
-  "buildId": "20261225-163241",
-  "releasedAt": "2026-12-25T16:32:41.337Z",
+  "version": "4.4.0",
+  "buildId": "20261225-175710",
+  "releasedAt": "2026-12-25T17:57:10.978Z",
   "highlights": [
-    "เพิ่มคลังเก็บคลิปถาวร \"Modal Cloud Output Vault\" (Volume: anidirector-outputs) — ทุกครั้งที่เรนเดอร์ Master 1080p เสร็จจะบันทึก .mp4 และ metadata ลงคลาวด์อัตโนมัติทันทีโดยไม่ต้องพึ่ง Apps Script URL",
-    "เพิ่ม Endpoint ใหม่ GET /outputs, GET /outputs/{filename} (รองรับ HTTP Range 206 สำหรับเลื่อนเวลา seek บนมือถือได้ลื่น) และ DELETE /outputs/{filename} พร้อมปุ่ม \"เล่นดูเต็มจอ\", \"ดาวน์โหลด .mp4\" และ \"ลบ\" ใน Tab 3",
-    "อัปเกรดตัวเล่น Master .mp4 ให้สตรีมผ่าน HTTP Range URL พร้อมปุ่ม \"ข้ามไปดู End Card\" และหน้าต่างเล่นเต็มจอ 9:16",
-    "ย้ายการซิงก์ Google Drive (Apps Script /exec) ลงเป็นตัวเลือกเสริมแบบพับเก็บได้ด้านล่าง คงโมเดล Wan 2.2 A14B MoE, Foley-XL, ACE-Step 1.5, Real-ESRGAN 1080p และธีม Living Nexus ไว้ครบ"
+    "True 9:16 เต็มจอไร้ขอบดำ (0px Black Bars): ปิด Letterbox 8.5% เป็นค่าเริ่มต้น เจนเฟรมแนวตั้ง 480×832 / 576×1024 และขยายด้วย Real-ESRGAN แบบ cover-scale crop สู่ 1080×1920 @ 24fps",
+    "Tab 2 อัปโหลด Keyframe จริง (<input type=\"file\">): แนบ First Frame (I2V), Last Frame (FLF2V) พร้อมรูปพรีวิวและสวิตช์ Auto-Chain ส่งเฟรมท้ายช็อตก่อนหน้าเป็นเฟรมเปิดช็อตถัดไปอัตโนมัติ",
+    "แก้ภาพนิ่งค้าง + ติดตั้ง Wan 2.2 2D Anime Style LoRA: ค่าเริ่มต้น 81 เฟรม (5.0s @ 16fps → RIFE v4.9 → 24fps), 8 Steps (4 High + 4 Low), Balanced LightX2V 0.80, SageAttention และ Anime LoRA (0.65–0.75)",
+    "เสียง Neural แท้ 100% (ไร้เสียง sine / ปิดตัดเงียบอัตโนมัติ): ACE-Step 1.5 Base (≥28 Steps) + HunyuanVideo-Foley-XL (-14 LUFS, -1.0 dBTP, fade เฉพาะ 1.2s ท้าย) และโหมดปิดท้ายเริ่มต้น \"บทประพันธ์ท้ายคลิป (Overlay)\" บนภาพเคลื่อนไหว 2.5–3.0s สุดท้าย"
   ]
 }
