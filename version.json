@@ -1,11 +1,11 @@
 {
-  "version": "3.6.0",
-  "buildId": "20261223-163206",
-  "releasedAt": "2026-12-23T16:32:06.710Z",
+  "version": "4.0.0",
+  "buildId": "20261225-091045",
+  "releasedAt": "2026-12-25T09:10:45.716Z",
   "highlights": [
-    "ปุ่ม \"📥 รับแพ็กเกจงานจาก Gemini Neon\" บน Header & หน้าหลัก ดึง EP.04 • TEASER (15s) + ภาพ/เสียงจาก Google Drive อัตโนมัติ",
-    "Director Approval Stepper 5 ขั้น: กดอนุมัติทีละขั้นพร้อมซิงก์สถานะ & Drive File ID กลับลง antigravity_to_neon.json",
-    "กฎ Canon ข้อที่ 9 เตือนห้ามใช้ shatter / disintegrate / destroy ในช็อตกลางเรื่อง + Auto-Stop Cloud GPU หลังอัปโหลด",
-    "โหมด Dedicated End Card (8–15 วิ) + FFmpeg acrossfade & loudnorm + ปุ่มลบตอนพร้อมยืนยัน 2 ชั้น + XMAS Special 100%"
+    "ยกเครื่อง UI มือถือ Android เหลือ 3 แท็บหลัก: รับงาน / เรนเดอร์ / ตรวจ & โพสต์ พร้อมฟอนต์ Noto Sans Thai & IBM Plex Sans Thai ครบทุกจุด",
+    "เพิ่มตัวสลับ Style Profile ด้านบนสุด: Guardian Cats • 2D Anime (Canon 9 ข้อ + กันซ้ำ 7 มิติ) ↔ AI Short Drama • Realistic",
+    "คงชุด ComfyUI Cinema Ensemble (5-Stage) ครบ + โหมดเชื่อมต่อจริง Modal HTTP / RunPod API / Custom ComfyUI + ปุ่มโหลด modal_worker.py & Raw Error Log",
+    "ลบระบบบิล/Stripe/PCI-DSS/Neon AI และป้ายสถานะจำลองหลอกตาทั้งหมด + คงระบบอัพสเกลฟรี Colab Real-ESRGAN 1080p และแพ็กโพสต์ FB EN/TH 8 แฮชแท็ก"
   ]
 }
