@@ -1,11 +1,11 @@
 {
-  "version": "4.3.0",
-  "buildId": "20261225-143648",
-  "releasedAt": "2026-12-25T14:36:48.864Z",
+  "version": "4.3.1",
+  "buildId": "20261225-163241",
+  "releasedAt": "2026-12-25T16:32:41.337Z",
   "highlights": [
-    "อัปเกรดเครื่องยนต์วิดีโอหลักเป็น Wan 2.2 A14B MoE (FP8 Scaled + LightX2V 4-Step LoRA) บน Modal L40S พร้อมตัวเลือกโหมด Cinema Pro / Fast Draft (Wan 2.2 5B), สูตรจำนวนเฟรมความยาวตรงป้ายจริง (3s/4s/5s @ 24fps) และ Negative Guard กันภาพเพี้ยน",
-    "ต่อระบบเสียงโรงหนังจริง (HunyuanVideo-Foley-XL + ACE-Step 1.5 Turbo BGM) และ GPU Real-ESRGAN อัพสเกลเป็น 1080×1920 อัตโนมัติก่อนส่งออกใน Pro Director's Cut พร้อมลดระดับ Soft Bloom ให้นุ่มไม่กลบหน้า",
-    "เพิ่มคลังคลิป Google Drive (AniDirector_Outputs) พร้อมสวิตช์บันทึกอัตโนมัติ ปุ่ม \"บันทึกลง Drive\" รายช็อต/Master และเทมเพลต Apps Script v4.3.0 (แสดงสถานะตามจริง)",
-    "ติดตั้งฟอนต์จริง (Playfair Display, Cormorant Garamond, Cinzel, Great Vibes, Noto Sans Thai) บน Modal, ยก End Card ขึ้นเหนือ Safe Zone 20% (bottom 28% / 62–72%), ย้ายป้าย Safe Zone ขึ้นเหนือปุ่มวิดีโอ, ล็อกสถานะ Test Connection ข้ามแท็บ และตัดย่อ Base64 ใน Raw Error Log"
+    "เพิ่มคลังเก็บคลิปถาวร \"Modal Cloud Output Vault\" (Volume: anidirector-outputs) — ทุกครั้งที่เรนเดอร์ Master 1080p เสร็จจะบันทึก .mp4 และ metadata ลงคลาวด์อัตโนมัติทันทีโดยไม่ต้องพึ่ง Apps Script URL",
+    "เพิ่ม Endpoint ใหม่ GET /outputs, GET /outputs/{filename} (รองรับ HTTP Range 206 สำหรับเลื่อนเวลา seek บนมือถือได้ลื่น) และ DELETE /outputs/{filename} พร้อมปุ่ม \"เล่นดูเต็มจอ\", \"ดาวน์โหลด .mp4\" และ \"ลบ\" ใน Tab 3",
+    "อัปเกรดตัวเล่น Master .mp4 ให้สตรีมผ่าน HTTP Range URL พร้อมปุ่ม \"ข้ามไปดู End Card\" และหน้าต่างเล่นเต็มจอ 9:16",
+    "ย้ายการซิงก์ Google Drive (Apps Script /exec) ลงเป็นตัวเลือกเสริมแบบพับเก็บได้ด้านล่าง คงโมเดล Wan 2.2 A14B MoE, Foley-XL, ACE-Step 1.5, Real-ESRGAN 1080p และธีม Living Nexus ไว้ครบ"
   ]
 }
