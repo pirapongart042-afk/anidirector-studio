@@ -1,11 +1,11 @@
 {
-  "version": "4.2.0",
-  "buildId": "20261225-122941",
-  "releasedAt": "2026-12-25T12:29:41.291Z",
+  "version": "4.3.0",
+  "buildId": "20261225-143648",
+  "releasedAt": "2026-12-25T14:36:48.864Z",
   "highlights": [
-    "แก้ POST /generate บน Modal L40S ให้สตาร์ต ComfyUI (127.0.0.1:8188) และรันโมเดล Wan 2.2 TI2V 5B (ungated) บน Volume ถาวร anidirector-models ส่งกลับ .mp4 แนวตั้ง 9:16 1080×1920 จริง",
-    "เพิ่มปุ่ม \"ติดตั้งแอป\" ขนาดกะทัดรัดมุมขวาบน รองรับ beforeinstallprompt บน Android Chrome + คำแนะนำ 2 ขั้นตอน และซ่อนอัตโนมัติในโหมด standalone",
-    "อัปเกรด Service Worker (skipWaiting + clients.claim) และระบบเช็กอัปเดตอัตโนมัติทุกครั้งที่เปิดหรือสลับกลับมาหน้าแอป พร้อมรีโหลด 1 ครั้งและแจ้ง Toast",
-    "แก้ตัวเลขความละเอียดใน System Check 13/13 รายการที่ 4 เป็น 1080×1920 • 11.4 Mbps"
+    "อัปเกรดเครื่องยนต์วิดีโอหลักเป็น Wan 2.2 A14B MoE (FP8 Scaled + LightX2V 4-Step LoRA) บน Modal L40S พร้อมตัวเลือกโหมด Cinema Pro / Fast Draft (Wan 2.2 5B), สูตรจำนวนเฟรมความยาวตรงป้ายจริง (3s/4s/5s @ 24fps) และ Negative Guard กันภาพเพี้ยน",
+    "ต่อระบบเสียงโรงหนังจริง (HunyuanVideo-Foley-XL + ACE-Step 1.5 Turbo BGM) และ GPU Real-ESRGAN อัพสเกลเป็น 1080×1920 อัตโนมัติก่อนส่งออกใน Pro Director's Cut พร้อมลดระดับ Soft Bloom ให้นุ่มไม่กลบหน้า",
+    "เพิ่มคลังคลิป Google Drive (AniDirector_Outputs) พร้อมสวิตช์บันทึกอัตโนมัติ ปุ่ม \"บันทึกลง Drive\" รายช็อต/Master และเทมเพลต Apps Script v4.3.0 (แสดงสถานะตามจริง)",
+    "ติดตั้งฟอนต์จริง (Playfair Display, Cormorant Garamond, Cinzel, Great Vibes, Noto Sans Thai) บน Modal, ยก End Card ขึ้นเหนือ Safe Zone 20% (bottom 28% / 62–72%), ย้ายป้าย Safe Zone ขึ้นเหนือปุ่มวิดีโอ, ล็อกสถานะ Test Connection ข้ามแท็บ และตัดย่อ Base64 ใน Raw Error Log"
   ]
 }
