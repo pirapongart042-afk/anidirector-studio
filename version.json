@@ -1,11 +1,11 @@
 {
-  "version": "4.1.0",
-  "buildId": "20261225-110612",
-  "releasedAt": "2026-12-25T11:06:12.436Z",
+  "version": "4.2.0",
+  "buildId": "20261225-122941",
+  "releasedAt": "2026-12-25T12:29:41.291Z",
   "highlights": [
-    "แก้บั๊กแสดงผล UI บน Android: กรอบ System Check 13/13 พับบรรทัดได้ครบทั้ง 13 รายการไม่ตัด \"...\" และปุ่ม \"โฟลเดอร์หลัก Upscale\" แสดงชื่อครบชัดเจน",
-    "เพิ่มหมวด 4. Pro Director's Cut ในแท็บ 3: 4 พรีเซ็ตหนังโรง, J-Cut/L-Cut, 5 ทรานซิชัน, 4 เกรดสี, Bloom/Grain/Vignette, Silence Drop, Auto-Ducking, -14 LUFS, Letterbox และต่อ End Card 9:16",
-    "อัปเกรด modal_worker.py ครบ 3 Endpoint: GET /health, POST /generate และ POST /render-cut พร้อมโหมด Dev ดู/คัดลอกคำสั่ง FFmpeg",
-    "Deploy ระบบ Modal Cloud GPU (pirapongart042) และผูก Endpoint URL เข้ากับแท็บ 2 & แท็บ 3 ใช้งานได้ทันที"
+    "แก้ POST /generate บน Modal L40S ให้สตาร์ต ComfyUI (127.0.0.1:8188) และรันโมเดล Wan 2.2 TI2V 5B (ungated) บน Volume ถาวร anidirector-models ส่งกลับ .mp4 แนวตั้ง 9:16 1080×1920 จริง",
+    "เพิ่มปุ่ม \"ติดตั้งแอป\" ขนาดกะทัดรัดมุมขวาบน รองรับ beforeinstallprompt บน Android Chrome + คำแนะนำ 2 ขั้นตอน และซ่อนอัตโนมัติในโหมด standalone",
+    "อัปเกรด Service Worker (skipWaiting + clients.claim) และระบบเช็กอัปเดตอัตโนมัติทุกครั้งที่เปิดหรือสลับกลับมาหน้าแอป พร้อมรีโหลด 1 ครั้งและแจ้ง Toast",
+    "แก้ตัวเลขความละเอียดใน System Check 13/13 รายการที่ 4 เป็น 1080×1920 • 11.4 Mbps"
   ]
 }

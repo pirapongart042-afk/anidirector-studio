@@ -31,16 +31,27 @@
         font-family: 'Noto Sans Thai', 'IBM Plex Sans Thai', 'Noto Sans Thai UI', 'Sarabun', 'Leelawadee UI', 'Thonburi', 'Tahoma', 'Roboto', system-ui, sans-serif;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-BPHxf4JV.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CyxRpoq0.css">
+    <script type="module" crossorigin src="./assets/index-2g5Je_Ip.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DK6MOD8d.css">
   </head>
   <body class="bg-[#03060C] text-slate-100 antialiased selection:bg-[#8AD8E8]/30 selection:text-[#DDF6FB]">
     <div id="root"></div>
     <script src="./standalone-shim.js"></script>
     <script>
+      window.__DEFERRED_PWA_PROMPT__ = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__DEFERRED_PWA_PROMPT__ = e;
+        window.dispatchEvent(new CustomEvent('anidirector:pwa-prompt-ready'));
+      });
       if ('serviceWorker' in navigator && !location.protocol.startsWith('file')) {
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('./sw.js').catch(function () {});
+          navigator.serviceWorker
+            .register('./sw.js', { updateViaCache: 'none' })
+            .then(function (reg) {
+              reg.update().catch(function () {});
+            })
+            .catch(function () {});
         });
       }
     </script>
