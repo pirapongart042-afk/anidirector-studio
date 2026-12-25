@@ -1,11 +1,11 @@
 {
-  "version": "4.5.0",
-  "buildId": "20261225-201453",
-  "releasedAt": "2026-12-25T20:14:53.478Z",
+  "version": "5.0.0",
+  "buildId": "20261225-220146",
+  "releasedAt": "2026-12-25T22:01:46.826Z",
   "highlights": [
-    "15s Multi-Shot Beat Director (4–5 ช็อตไม่นิ่งแช่มุมเดียว): สลับมุมกล้อง Calm Hook → Escalation Close-Up → Low-Angle Action Climax → Warm Payoff พร้อม True 9:16 1080×1920 @ 24fps (0px ขอบดำ)",
-    "Stage 1 Auto-Keyframe + IP-Adapter Character Lock: ใช้ Animagine XL 4.0 Opt สร้างภาพเปิด 9:16 และล็อกหน้าแมว/คน/พร็อพข้ามช็อตอัตโนมัติ (ไม่มี T2V Fallback และให้ไฟล์ที่อัปโหลดเองสำคัญสุดเสมอ)",
-    "Ultra Cinema 95% (24 Steps, No LightX2V) + AniSora V3.2 + LTX-2.5 22B INT8: Dual Physics (Calm shift 5.0 / Action shift 7.5–8.5) กันปลอกคอหลอน/แก้วกาแฟหาย และเลือกเครื่องยนต์ได้จริงใน Tab 2",
-    "Per-Shot MMAudio V2 Foley + ACE-Step Piano→Strings (กัน Folk/Accordion) + 3-Stage Dynamic Audio (16–25 dB DR, -14 LUFS) และ Poetic Overlay ตัวอักษรขาวมีขอบดำเงาชัดในพื้นที่ว่างแบบขึ้นทีละบรรทัด"
+    "Celestial Arcane Nexus v5.0: หน้าจอ Astrolabe Stargate Boot (0%→100%), Parallax วงแหวนรูนตามไจโร/เมาส์, 4 Astral Cores สถานะจริง และ Starlight Trail 60fps",
+    "Hybrid Kling 4.5 Preview + Free Modal L40S 1080p: สร้างด้วย APIMODELS/BeatAPI (480p ประหยัด 3 เท่า หรือ 1080p Native) แล้วอัปสเกล 1080×1920 ฟรีอัตโนมัติพร้อม Poetic Overlay",
+    "ASTRAL VAULT Prepaid THB Wallet + GPU Reactor Gauge: หลอดคริสตัลเปลี่ยนสี, มิเตอร์ตัวเลขหมุน, โหมดซ่อนยอดรูน (✦✦✦✦), มิเตอร์เครดิต Modal $30/เดือน รีเซ็ตทุกวันที่ 1",
+    "Adaptive Command Deck & PIN Vault: มือถือ 3 แท็บใช้งานมือเดียว / คอมพิวเตอร์ 3 คอลัมน์, กดลูกแก้วค้าง 5 วิเปิด Vault ตั้งรหัส PIN ใส่ Kling API Key และปุ่ม Twin-Star เชื่อมแชต Gemini"
   ]
 }
