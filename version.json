@@ -1,11 +1,11 @@
 {
-  "version": "4.0.1",
-  "buildId": "20261225-095709",
-  "releasedAt": "2026-12-25T09:57:09.638Z",
+  "version": "4.1.0",
+  "buildId": "20261225-110612",
+  "releasedAt": "2026-12-25T11:06:12.436Z",
   "highlights": [
-    "คืนหน้าลูกแก้ว Living Nexus Orb พร้อมเสียงปลุกระบบ, System Check 13/13, ปุ่มเปิด/ปิดเอฟเฟกต์ (ออโรร่า พาร์ติเคิล Glassmorphism Shimmer & Hover/Ripple) และแอนิเมชันสลับแท็บ",
-    "ลบส่วนโพสต์ Facebook ออกทั้งหมด เปลี่ยนชื่อแท็บ 3 เป็น \"ตรวจ & ส่งออก\" และส่วนย่อย \"3. การ์ดปิดท้าย 9:16\"",
-    "เพิ่ม Multi-Part Character Anchor Lock + ช่องเสริม Last Frame เฉพาะช็อตสุดท้าย ส่งต่อเข้า modal_worker.py และ Kling 4.5 Fallback",
-    "Preload ฟอนต์ Noto Sans Thai / IBM Plex Sans Thai พร้อม display=swap และฟอนต์ไทยของระบบ แก้อาการกระพริบเป็นกล่องสี่เหลี่ยม และขยายช่องชื่อช็อตเต็มบรรทัดบน Android"
+    "แก้บั๊กแสดงผล UI บน Android: กรอบ System Check 13/13 พับบรรทัดได้ครบทั้ง 13 รายการไม่ตัด \"...\" และปุ่ม \"โฟลเดอร์หลัก Upscale\" แสดงชื่อครบชัดเจน",
+    "เพิ่มหมวด 4. Pro Director's Cut ในแท็บ 3: 4 พรีเซ็ตหนังโรง, J-Cut/L-Cut, 5 ทรานซิชัน, 4 เกรดสี, Bloom/Grain/Vignette, Silence Drop, Auto-Ducking, -14 LUFS, Letterbox และต่อ End Card 9:16",
+    "อัปเกรด modal_worker.py ครบ 3 Endpoint: GET /health, POST /generate และ POST /render-cut พร้อมโหมด Dev ดู/คัดลอกคำสั่ง FFmpeg",
+    "Deploy ระบบ Modal Cloud GPU (pirapongart042) และผูก Endpoint URL เข้ากับแท็บ 2 & แท็บ 3 ใช้งานได้ทันที"
   ]
 }

@@ -1,7 +1,7 @@
 {
   "ok": true,
   "source": "drive_sync_feed",
-  "syncedAt": "2026-12-25T09:57:22.504Z",
+  "syncedAt": "2026-12-25T11:08:22.587Z",
   "bridgeFolderId": "1AB2XHaBawzFakeVhjIpskLkWfH7EmuRU",
   "projectFolderId": "1KFCxDj2ByZrykveu-HlyEMtTlYk-Iqpq",
   "bridgeFiles": [
@@ -99,8 +99,8 @@
       "endingMusicUrl": "",
       "storyboardFileIds": [],
       "approvalState": {},
-      "createdAt": "2026-12-25T09:57:23.536Z",
-      "updatedAt": "2026-12-25T09:57:23.536Z"
+      "createdAt": "2026-12-25T11:08:23.555Z",
+      "updatedAt": "2026-12-25T11:08:23.555Z"
     }
   ],
   "sequences": [
@@ -172,8 +172,8 @@
         "Drive synced master prompt"
       ],
       "compiledPrompt": "Modern Japanese theatrical 2D anime trailer masterpiece using the locked 4-pillar visual formula—Makoto Shinkai / CoMix Wave crisp fine ink linework, intense dual rim-lighting, glossy reflections, and shallow bokeh, Studio Ghibli cozy lived-in urban warmth, Frieren refined celestial magic, and ufotable-grade ultra-fluid sakuga combat VFX, vertical 9:16 composition, zero dialogue, no subtitles, no on-screen text.\n\n[0:00-0:03] BURNOUT HOOK: Inside a rainy night Japanese 1K apartment, an exhausted late-20s woman in a cream knit cardigan slumps face-down asleep on her cluttered low desk (paperwork stacks, laptop with sticky notes, cold coffee mug). An unseen crushing supernatural weight slams down, making her dark coffee ripple violently and cracking the wooden tabletop. On the blue cushion beside her, her wonderfully chubby orange ginger tabby cat (100% natural feline form, no outfits) snaps its sleepy eyes wide open with a flash of molten solar gold and gives a hilariously unimpressed deadpan blink.\n\n[0:03-0:07] BOSS ENTRANCE VS. ONE-PAW BLOCK: Raindrops freeze mid-air outside the balcony glass as the ceiling twists open into a bronze Roman-numeral clockwork rift. The monumental Clockwork Stone Colossus (obsidian sundial helm, spinning Roman halo, orbiting crimson hourglasses, twin serrated clock-hand greatswords) drops a blazing basalt deadline slab toward her—only for the chubby orange cat to lazily hop onto the table and halt the massive falling slab dead mid-air on ONE plump orange paw, erupting in blazing ufotable molten-gold Solar Gravity astrolabe rings and golden lightning sparks.\n\n[0:07-0:12] SAKUGA CLIMAX MONTAGE: Flash-cut to a crumbling clockwork stone cathedral floating above a burning amber sunset cloud sea. The chubby orange cat does a comical pre-pounce butt-wiggle, then explodes into blinding '3 AM cat zoomies' pinball speed—ricocheting through dozens of golden Solar Gravity portal rings around the staggering Colossus—before curling into a deadpan miniature golden sun and plunging straight through the titan in a breathtaking volumetric Solar Horizon Supernova Drop that shatters the entire Colossus into a glittering ocean of weightless golden hourglass sand!\n\n[0:12-0:15] HEARTWARMING MORNING PAYOFF: Seamless golden sunrise transition back to the sunlit 1K apartment. The young woman wakes up stretching with pure lighthearted relief and zero tears, bursting into a bright warm laugh as she hugs her goofy chubby orange tabby cat sprawled belly-up fast asleep across her paperwork.\n\nAudio: Rain and sub-bass gravity thud (0:00-0:03) -> ticking cathedral clock and heavy brass hit punctured by a cheeky golden chime (0:03-0:07) -> explosive Frieren-style orchestral sakuga crescendo with taiko drums and solar supernova shimmer (0:07-0:12) -> bright breezy morning acoustic guitar and warm final piano chord (0:12-0:15).",
-      "createdAt": "2026-12-25T09:57:23.536Z",
-      "updatedAt": "2026-12-25T09:57:23.536Z"
+      "createdAt": "2026-12-25T11:08:23.555Z",
+      "updatedAt": "2026-12-25T11:08:23.555Z"
     }
   ],
   "enrichedEpisodes": []
