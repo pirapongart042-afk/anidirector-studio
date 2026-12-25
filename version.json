@@ -1,11 +1,11 @@
 {
-  "version": "4.0.0",
-  "buildId": "20261225-091045",
-  "releasedAt": "2026-12-25T09:10:45.716Z",
+  "version": "4.0.1",
+  "buildId": "20261225-095709",
+  "releasedAt": "2026-12-25T09:57:09.638Z",
   "highlights": [
-    "ยกเครื่อง UI มือถือ Android เหลือ 3 แท็บหลัก: รับงาน / เรนเดอร์ / ตรวจ & โพสต์ พร้อมฟอนต์ Noto Sans Thai & IBM Plex Sans Thai ครบทุกจุด",
-    "เพิ่มตัวสลับ Style Profile ด้านบนสุด: Guardian Cats • 2D Anime (Canon 9 ข้อ + กันซ้ำ 7 มิติ) ↔ AI Short Drama • Realistic",
-    "คงชุด ComfyUI Cinema Ensemble (5-Stage) ครบ + โหมดเชื่อมต่อจริง Modal HTTP / RunPod API / Custom ComfyUI + ปุ่มโหลด modal_worker.py & Raw Error Log",
-    "ลบระบบบิล/Stripe/PCI-DSS/Neon AI และป้ายสถานะจำลองหลอกตาทั้งหมด + คงระบบอัพสเกลฟรี Colab Real-ESRGAN 1080p และแพ็กโพสต์ FB EN/TH 8 แฮชแท็ก"
+    "คืนหน้าลูกแก้ว Living Nexus Orb พร้อมเสียงปลุกระบบ, System Check 13/13, ปุ่มเปิด/ปิดเอฟเฟกต์ (ออโรร่า พาร์ติเคิล Glassmorphism Shimmer & Hover/Ripple) และแอนิเมชันสลับแท็บ",
+    "ลบส่วนโพสต์ Facebook ออกทั้งหมด เปลี่ยนชื่อแท็บ 3 เป็น \"ตรวจ & ส่งออก\" และส่วนย่อย \"3. การ์ดปิดท้าย 9:16\"",
+    "เพิ่ม Multi-Part Character Anchor Lock + ช่องเสริม Last Frame เฉพาะช็อตสุดท้าย ส่งต่อเข้า modal_worker.py และ Kling 4.5 Fallback",
+    "Preload ฟอนต์ Noto Sans Thai / IBM Plex Sans Thai พร้อม display=swap และฟอนต์ไทยของระบบ แก้อาการกระพริบเป็นกล่องสี่เหลี่ยม และขยายช่องชื่อช็อตเต็มบรรทัดบน Android"
   ]
 }
