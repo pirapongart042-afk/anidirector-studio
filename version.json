@@ -1,11 +1,11 @@
 {
-  "version": "6.5.0",
-  "buildId": "20261226-134448",
-  "releasedAt": "2026-12-26T13:44:48.870Z",
+  "version": "6.6.0",
+  "buildId": "20261226-152741",
+  "releasedAt": "2026-12-26T15:27:41.958Z",
   "highlights": [
-    "Phase 3 Reels Factory (Modal CPU + Remotion): สร้างสคริปต์ไวรัลไทย (Hook → Context → Twist → Closing) พร้อม 3 พรีเซ็ต Remotion (Thai Documentary, Swiss Collage, Tech Blueprint), สต็อกฟรี Pexels/Pixabay/Wikimedia + BiRefNet, Custom Clip Slot, Edge-TTS ไทย, WhisperX word-sync และมิกซ์เสียง -14 LUFS",
-    "Phase 4 Pre- & Post-Production Studio (Modal L40S): แท็บแยกสำหรับสร้าง Keyframe/Master Anchor ส่งต่อไปยัง Kling 4.5, สตูดิโอภาพสินค้า BiRefNet + IC-Light 2K และห้องอัปเกรดวิดีโอ SeedVR2 / Real-ESRGAN Anime 6B + RIFE + MMAudio พร้อม A/B Compare Slider",
-    "Private Studio Dedicated Entry & Image-to-Image Edit: แยกปุ่ม PIN ในเมนู ☰ เป็น Engine Vault (หลังบ้าน) และ Private Studio (โหมดลับ) พร้อมโหมดแก้ไขภาพ Qwen-Image-Edit-2511 (diffusers ล้วน) อัปสเกล 2K และลบเกลี้ยงออกจาก Modal Volume",
-    "Mobile Scroll, Output Vault & System Check Fixes: ถอด backdrop-filter/preserve-3d หนักๆ บนมือถือ, ซ่อนแท็บที่ไม่ใช้งาน (unmount), รื้อ Output Vault เป็น Single-Card Viewer ลื่นๆ 1 คลิป/ปัด, แก้ป้าย Modal L40S/Astral Vault ไม่ตัดคำ และกรองเวอร์ชัน ffmpeg สะอาด"
+    "Director's Autopilot (3-Step Brief Studio): กล่องวางบรีฟอัจฉริยะ Smart Paste แยก Multi-Part/JSON อัตโนมัติ, แถวเลือกสไตล์ + แนบ Master Anchor และปุ่มเริ่มสร้างคลิปเดียว พร้อมลิ้นชักตั้งค่าขั้นสูงแบบพับเก็บ",
+    "AI Music Studio (ACE-Step 1.5 XL Turbo • ฟรี Modal L40S): แท็บย่อยที่ 3 ใน Pre/Post Studio สร้างเพลง BGM 15–120s พร้อมพรีเซ็ต, เครื่องเล่น Waveform, ดาวน์โหลด .mp3/.wav และส่งไปมิกซ์ลง Post-Production / Reels Factory ด้วย Auto-Ducking -14 LUFS",
+    "Surgical Scene Patch (ตัดซ่อมเฉพาะช่วงอัตโนมัติ): ปุ่มตัดซ่อมทุกคลิปใน Output Vault & Post-Prod เลือกช่วงเวลา ดูเฟรมต้น-ท้าย แก้ด้วย Kling 4.5 FLF2V (คิดเงินเฉพาะช่วงซ่อม) แล้วต่อด้วย FFmpeg 0.15s xfade/acrossfade ไม่ทับไฟล์เดิม",
+    "AAA Sci-Fi × Arcane Visual Leap & UI Bugfixes: วงแหวน Astrolabe 3 มิติ 3 วง + ดาวกระพริบ + หางดาวหาง + คลื่นช็อกเวฟจากจุดแตะ + ชิ้นผลึกคริสตัล, ซิงก์คลังคลิป /outputs ร่วมกัน, แก้กระพริบสลับแท็บบนมือถือ และปรับ Astral Cores เป็น 2×2 อ่านครบไม่ตัดคำ"
   ]
 }
