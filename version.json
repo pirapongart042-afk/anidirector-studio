@@ -1,11 +1,11 @@
 {
-  "version": "6.6.1",
-  "buildId": "20261226-170624",
-  "releasedAt": "2026-12-26T17:06:24.279Z",
+  "version": "6.6.2",
+  "buildId": "20261226-182844",
+  "releasedAt": "2026-12-26T18:28:44.745Z",
   "highlights": [
-    "ปลดล็อกการเลื่อนหน้าจอแนวตั้งบนมือถือ Android Chrome (overflow-x: clip + Scroll Root เดียว ไม่มี nested scroll หรือ overscroll lock)",
-    "Private Studio Image-to-Image Edit (Qwen-Image-Edit-2511 บน Modal L40S): ใช้งานได้จริง E2E พร้อม persistent cache /outputs/.hf_cache, sequential CPU offload, รองรับซ้อน Custom LoRA Adapters, อัปสเกล 2K Real-ESRGAN และลบถาวร 404",
-    "เก็บรักษาสถานะ Image-to-Image Edit ข้ามแท็บ (Lifted State + Background Polling ใน App.tsx) สลับระหว่าง Image-to-Video ↔ Image-to-Image Edit หรือย่อหน้ารอได้โดยไม่เสียภาพ/พรอมต์/งานที่กำลังรัน",
-    "Unified 3D Waiting Sanctuary (z-[9996]): ครบทุกเครื่องยนต์ (Kling 4.5, Reels Newsroom, Crimson I2V/I2I, Pre/Post Studio, AI Music Studio และ Scene Patch) พร้อมปุ่ม “ย่อหน้าต่างไปใช้เมนูอื่น (รันเบื้องหลัง)” ทั้งมือถือและคอม"
+    "Reels Factory v6.6.2 (Non-Blocking Async): /reels/plan ตอบกลับใน < 10 วินาที ไม่บล็อก /health พร้อมแปลคีย์เวิร์ดไทย→อังกฤษอัตโนมัติ (Wikimedia/Pixabay/Pexels) และ User-Agent มาตรฐาน",
+    "Async Reels Render Pipeline (/reels/render/start + /reels/render/status): เชื่อมต่อ 3D Cyber Newsroom แสดง % และขั้นตอนสดภาษาไทย พร้อมปุ่มเปิดหน้าจอรอเมื่อรันเบื้องหลัง และบันทึก .mp4 ลง Output Vault อัตโนมัติ",
+    "อัปเกรดเสียงพากย์ไทยให้เสถียร 100%: edge-tts>=7.4.3 พร้อมระบบ retry อัตโนมัติและสำรองด้วย gTTS ภาษาไทยเมื่อ Microsoft WebSocket ปิดการเชื่อมต่อจาก IP คลาวด์",
+    "3D Visual Overdrive Boost: วงแหวน Astrolabe สว่างชัด 0.62–0.82 พร้อมวงแหวนฮาโล+ริบบิ้น+ดาวกลุ่มดาว, คริสตัล 12 ชิ้นเรืองแสงพร้อมขอบคมและแกนกลาง, ดาวตก 6 เส้นไล่สี, Shockwave 2 ชั้น + ประกายไฟ 52 ดวงตอนแตะ และแก้กรอบทอง THEME PREVIEW"
   ]
 }
