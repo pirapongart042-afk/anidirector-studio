@@ -1,11 +1,11 @@
 {
-  "version": "5.2.0",
-  "buildId": "20261226-104232",
-  "releasedAt": "2026-12-26T10:42:32.129Z",
+  "version": "5.2.2",
+  "buildId": "20261226-113726",
+  "releasedAt": "2026-12-26T11:37:26.845Z",
   "highlights": [
-    "OMNI Living Nexus v5.2 (GPU Curl-Noise Particle Silk Engine): รันผืนอนุภาคไหมแสง Champagne Gold & Ice Blue ทั่วทั้งระบบ พร้อมเปิดหน้า Particle Title Assembly → วงแหวนอนุภาคหายใจรอแตะ → วาร์ป 2.4 วินาที",
-    "Living Particle System Check Burst & Spatial Audio: กด 6/7 เพื่อระเบิดอนุภาคไหมแสงคู่กับแผง Glass Side-Sheet และเสียงแก้วมาริมบาไล่ระดับผ่าน Dark-Hall Reverb",
-    "Dual Aureole Waiting Screens & 100vw Panoramic 16:9/21:9: สลับธีม Atelier / Cyber Newsroom พร้อมโหมด Zen 3D (กด F หรือไอคอนมุมขวาบน) เต็มจอไร้ขอบ",
-    "Overdrive UX Polish & PIN-Locked Private Studio: ย้ายราคาต่อคลิปเข้าหน้ายืนยันบาท แสดงยอดเงินคงเหลือจริงบนปุ่ม Overdrive และรองรับห้องลับ Wan 3.0 Spicy หลัง PIN 4 หลัก"
+    "WebGL 3D Curl-Noise Particle Canvas Hotfix: การันตี mount <canvas id=\"anidirector-webgl-canvas\"> ทุกหน้า (18,000 จุดมือถือ / 52,000+ เดสก์ท็อป) พร้อมแก้ FP16 shader สำหรับ GPU มือถือ Android และมี HTML5 2D Particle Fallback กันจอมืด",
+    "Live 3D Renderer Status Telemetry: แสดงสถานะ WebGL2 / WebGL1 / Canvas 2D Fallback และจำนวนอนุภาค + FPS จริงในหน้า System Check",
+    "Android Chrome Audio Engine Fix: ปลดล็อก AudioContext ทันทีในการแตะครั้งแรก เพิ่มความดัง Master Gain (0.46) ปุ่มทดสอบเสียง 3D (Test Audio) ในเมนู ☰ และปุ่มเปิด/ปิด Ambient Pad Drone ในหน้า 3D Preview",
+    "Translucent Obsidian Glass Panels: ปรับความโปร่งแสงการ์ดกระจกให้มองเห็นม่านอนุภาคไหมแสงเรืองด้านหลังชัดเจนทุกหน้าจอ (Atelier / Newsroom / Crimson)"
   ]
 }
