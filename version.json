@@ -1,11 +1,11 @@
 {
-  "version": "5.2.2",
-  "buildId": "20261226-113726",
-  "releasedAt": "2026-12-26T11:37:26.845Z",
+  "version": "6.5.0",
+  "buildId": "20261226-134448",
+  "releasedAt": "2026-12-26T13:44:48.870Z",
   "highlights": [
-    "WebGL 3D Curl-Noise Particle Canvas Hotfix: การันตี mount <canvas id=\"anidirector-webgl-canvas\"> ทุกหน้า (18,000 จุดมือถือ / 52,000+ เดสก์ท็อป) พร้อมแก้ FP16 shader สำหรับ GPU มือถือ Android และมี HTML5 2D Particle Fallback กันจอมืด",
-    "Live 3D Renderer Status Telemetry: แสดงสถานะ WebGL2 / WebGL1 / Canvas 2D Fallback และจำนวนอนุภาค + FPS จริงในหน้า System Check",
-    "Android Chrome Audio Engine Fix: ปลดล็อก AudioContext ทันทีในการแตะครั้งแรก เพิ่มความดัง Master Gain (0.46) ปุ่มทดสอบเสียง 3D (Test Audio) ในเมนู ☰ และปุ่มเปิด/ปิด Ambient Pad Drone ในหน้า 3D Preview",
-    "Translucent Obsidian Glass Panels: ปรับความโปร่งแสงการ์ดกระจกให้มองเห็นม่านอนุภาคไหมแสงเรืองด้านหลังชัดเจนทุกหน้าจอ (Atelier / Newsroom / Crimson)"
+    "Phase 3 Reels Factory (Modal CPU + Remotion): สร้างสคริปต์ไวรัลไทย (Hook → Context → Twist → Closing) พร้อม 3 พรีเซ็ต Remotion (Thai Documentary, Swiss Collage, Tech Blueprint), สต็อกฟรี Pexels/Pixabay/Wikimedia + BiRefNet, Custom Clip Slot, Edge-TTS ไทย, WhisperX word-sync และมิกซ์เสียง -14 LUFS",
+    "Phase 4 Pre- & Post-Production Studio (Modal L40S): แท็บแยกสำหรับสร้าง Keyframe/Master Anchor ส่งต่อไปยัง Kling 4.5, สตูดิโอภาพสินค้า BiRefNet + IC-Light 2K และห้องอัปเกรดวิดีโอ SeedVR2 / Real-ESRGAN Anime 6B + RIFE + MMAudio พร้อม A/B Compare Slider",
+    "Private Studio Dedicated Entry & Image-to-Image Edit: แยกปุ่ม PIN ในเมนู ☰ เป็น Engine Vault (หลังบ้าน) และ Private Studio (โหมดลับ) พร้อมโหมดแก้ไขภาพ Qwen-Image-Edit-2511 (diffusers ล้วน) อัปสเกล 2K และลบเกลี้ยงออกจาก Modal Volume",
+    "Mobile Scroll, Output Vault & System Check Fixes: ถอด backdrop-filter/preserve-3d หนักๆ บนมือถือ, ซ่อนแท็บที่ไม่ใช้งาน (unmount), รื้อ Output Vault เป็น Single-Card Viewer ลื่นๆ 1 คลิป/ปัด, แก้ป้าย Modal L40S/Astral Vault ไม่ตัดคำ และกรองเวอร์ชัน ffmpeg สะอาด"
   ]
 }
