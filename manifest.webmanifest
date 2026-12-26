@@ -1,14 +1,14 @@
 {
   "name": "AniDirector OS Studio",
   "short_name": "AniDirector",
-  "description": "3D Astral Sanctuary AI Anime & Reels Studio (Kling 4.5 + Modal L40S 1080p + Multi-Part Chain)",
+  "description": "OMNI Living Nexus v5.2 — GPU Curl-Noise Particle Silk AI Anime & Reels Studio (Kling 4.5 + Modal L40S 1080p)",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
-  "background_color": "#050712",
-  "theme_color": "#050712",
+  "background_color": "#03060C",
+  "theme_color": "#03060C",
   "lang": "th",
   "icons": [
     {

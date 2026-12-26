@@ -1,4 +1,4 @@
-const CACHE_NAME = 'anidirector-nexus-20261226-083933';
+const CACHE_NAME = 'anidirector-nexus-20261226-104232';
 const CORE_ASSETS = [
   './',
   './index.html',

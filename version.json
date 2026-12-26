@@ -1,11 +1,11 @@
 {
-  "version": "5.1.0",
-  "buildId": "20261226-083933",
-  "releasedAt": "2026-12-26T08:39:33.207Z",
+  "version": "5.2.0",
+  "buildId": "20261226-104232",
+  "releasedAt": "2026-12-26T10:42:32.129Z",
   "highlights": [
-    "3D Astral Sanctuary (Three.js + GLSL): หน้า Stargate Boot 3 วงแหวนล็อก 100% รอแตะ แล้วบินผ่านอุโมงค์วาร์ป 2.4 วินาที พร้อมเสียง Cinema Reverb & Sub-Bass หลายเลเยอร์",
-    "Dual 3D Waiting Screens (ดูตัวอย่างฟรีได้จากเมนู ☰): 3D Celestial Atelier (แมวผู้พิทักษ์) และ 3D Cyber Newsroom (เรดาร์ + แท่ง EQ โต้ตอบได้)",
-    "Multi-Screen Command Bridge & Panoramic 21:9 Cockpit: แยกหน้าตามือถือ 9:16, เดสก์ท็อป 16:9 และจอ 21:9 พร้อม 3D Hologram Filmstrip",
-    "Auto Multi-Part Chain + Master Anchor Relay + Review Gate: รองรับแบ่ง 2–12 Parts ต่อเฟรมอัตโนมัติ อัปสเกล 1080p ฟรีบน L40S แล้วรวม Master -14 LUFS ในคลัง /outputs"
+    "OMNI Living Nexus v5.2 (GPU Curl-Noise Particle Silk Engine): รันผืนอนุภาคไหมแสง Champagne Gold & Ice Blue ทั่วทั้งระบบ พร้อมเปิดหน้า Particle Title Assembly → วงแหวนอนุภาคหายใจรอแตะ → วาร์ป 2.4 วินาที",
+    "Living Particle System Check Burst & Spatial Audio: กด 6/7 เพื่อระเบิดอนุภาคไหมแสงคู่กับแผง Glass Side-Sheet และเสียงแก้วมาริมบาไล่ระดับผ่าน Dark-Hall Reverb",
+    "Dual Aureole Waiting Screens & 100vw Panoramic 16:9/21:9: สลับธีม Atelier / Cyber Newsroom พร้อมโหมด Zen 3D (กด F หรือไอคอนมุมขวาบน) เต็มจอไร้ขอบ",
+    "Overdrive UX Polish & PIN-Locked Private Studio: ย้ายราคาต่อคลิปเข้าหน้ายืนยันบาท แสดงยอดเงินคงเหลือจริงบนปุ่ม Overdrive และรองรับห้องลับ Wan 3.0 Spicy หลัง PIN 4 หลัก"
   ]
 }
