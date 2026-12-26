@@ -1,11 +1,11 @@
 {
-  "version": "6.6.0",
-  "buildId": "20261226-152741",
-  "releasedAt": "2026-12-26T15:27:41.958Z",
+  "version": "6.6.1",
+  "buildId": "20261226-170624",
+  "releasedAt": "2026-12-26T17:06:24.279Z",
   "highlights": [
-    "Director's Autopilot (3-Step Brief Studio): กล่องวางบรีฟอัจฉริยะ Smart Paste แยก Multi-Part/JSON อัตโนมัติ, แถวเลือกสไตล์ + แนบ Master Anchor และปุ่มเริ่มสร้างคลิปเดียว พร้อมลิ้นชักตั้งค่าขั้นสูงแบบพับเก็บ",
-    "AI Music Studio (ACE-Step 1.5 XL Turbo • ฟรี Modal L40S): แท็บย่อยที่ 3 ใน Pre/Post Studio สร้างเพลง BGM 15–120s พร้อมพรีเซ็ต, เครื่องเล่น Waveform, ดาวน์โหลด .mp3/.wav และส่งไปมิกซ์ลง Post-Production / Reels Factory ด้วย Auto-Ducking -14 LUFS",
-    "Surgical Scene Patch (ตัดซ่อมเฉพาะช่วงอัตโนมัติ): ปุ่มตัดซ่อมทุกคลิปใน Output Vault & Post-Prod เลือกช่วงเวลา ดูเฟรมต้น-ท้าย แก้ด้วย Kling 4.5 FLF2V (คิดเงินเฉพาะช่วงซ่อม) แล้วต่อด้วย FFmpeg 0.15s xfade/acrossfade ไม่ทับไฟล์เดิม",
-    "AAA Sci-Fi × Arcane Visual Leap & UI Bugfixes: วงแหวน Astrolabe 3 มิติ 3 วง + ดาวกระพริบ + หางดาวหาง + คลื่นช็อกเวฟจากจุดแตะ + ชิ้นผลึกคริสตัล, ซิงก์คลังคลิป /outputs ร่วมกัน, แก้กระพริบสลับแท็บบนมือถือ และปรับ Astral Cores เป็น 2×2 อ่านครบไม่ตัดคำ"
+    "ปลดล็อกการเลื่อนหน้าจอแนวตั้งบนมือถือ Android Chrome (overflow-x: clip + Scroll Root เดียว ไม่มี nested scroll หรือ overscroll lock)",
+    "Private Studio Image-to-Image Edit (Qwen-Image-Edit-2511 บน Modal L40S): ใช้งานได้จริง E2E พร้อม persistent cache /outputs/.hf_cache, sequential CPU offload, รองรับซ้อน Custom LoRA Adapters, อัปสเกล 2K Real-ESRGAN และลบถาวร 404",
+    "เก็บรักษาสถานะ Image-to-Image Edit ข้ามแท็บ (Lifted State + Background Polling ใน App.tsx) สลับระหว่าง Image-to-Video ↔ Image-to-Image Edit หรือย่อหน้ารอได้โดยไม่เสียภาพ/พรอมต์/งานที่กำลังรัน",
+    "Unified 3D Waiting Sanctuary (z-[9996]): ครบทุกเครื่องยนต์ (Kling 4.5, Reels Newsroom, Crimson I2V/I2I, Pre/Post Studio, AI Music Studio และ Scene Patch) พร้อมปุ่ม “ย่อหน้าต่างไปใช้เมนูอื่น (รันเบื้องหลัง)” ทั้งมือถือและคอม"
   ]
 }
