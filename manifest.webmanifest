@@ -1,13 +1,14 @@
 {
   "name": "AniDirector OS Studio",
   "short_name": "AniDirector",
-  "description": "Mobile-first Living Nexus AI Anime Studio for Guardian Cats (Cloud GPU, Preview/Edit, Colab 1080p Upscale & Gemini Neon)",
+  "description": "3D Astral Sanctuary AI Anime & Reels Studio (Kling 4.5 + Modal L40S 1080p + Multi-Part Chain)",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#03060C",
-  "theme_color": "#03060C",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#050712",
+  "theme_color": "#050712",
   "lang": "th",
   "icons": [
     {

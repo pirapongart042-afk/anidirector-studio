@@ -1,11 +1,11 @@
 {
-  "version": "5.0.0",
-  "buildId": "20261225-220146",
-  "releasedAt": "2026-12-25T22:01:46.826Z",
+  "version": "5.1.0",
+  "buildId": "20261226-083933",
+  "releasedAt": "2026-12-26T08:39:33.207Z",
   "highlights": [
-    "Celestial Arcane Nexus v5.0: หน้าจอ Astrolabe Stargate Boot (0%→100%), Parallax วงแหวนรูนตามไจโร/เมาส์, 4 Astral Cores สถานะจริง และ Starlight Trail 60fps",
-    "Hybrid Kling 4.5 Preview + Free Modal L40S 1080p: สร้างด้วย APIMODELS/BeatAPI (480p ประหยัด 3 เท่า หรือ 1080p Native) แล้วอัปสเกล 1080×1920 ฟรีอัตโนมัติพร้อม Poetic Overlay",
-    "ASTRAL VAULT Prepaid THB Wallet + GPU Reactor Gauge: หลอดคริสตัลเปลี่ยนสี, มิเตอร์ตัวเลขหมุน, โหมดซ่อนยอดรูน (✦✦✦✦), มิเตอร์เครดิต Modal $30/เดือน รีเซ็ตทุกวันที่ 1",
-    "Adaptive Command Deck & PIN Vault: มือถือ 3 แท็บใช้งานมือเดียว / คอมพิวเตอร์ 3 คอลัมน์, กดลูกแก้วค้าง 5 วิเปิด Vault ตั้งรหัส PIN ใส่ Kling API Key และปุ่ม Twin-Star เชื่อมแชต Gemini"
+    "3D Astral Sanctuary (Three.js + GLSL): หน้า Stargate Boot 3 วงแหวนล็อก 100% รอแตะ แล้วบินผ่านอุโมงค์วาร์ป 2.4 วินาที พร้อมเสียง Cinema Reverb & Sub-Bass หลายเลเยอร์",
+    "Dual 3D Waiting Screens (ดูตัวอย่างฟรีได้จากเมนู ☰): 3D Celestial Atelier (แมวผู้พิทักษ์) และ 3D Cyber Newsroom (เรดาร์ + แท่ง EQ โต้ตอบได้)",
+    "Multi-Screen Command Bridge & Panoramic 21:9 Cockpit: แยกหน้าตามือถือ 9:16, เดสก์ท็อป 16:9 และจอ 21:9 พร้อม 3D Hologram Filmstrip",
+    "Auto Multi-Part Chain + Master Anchor Relay + Review Gate: รองรับแบ่ง 2–12 Parts ต่อเฟรมอัตโนมัติ อัปสเกล 1080p ฟรีบน L40S แล้วรวม Master -14 LUFS ในคลัง /outputs"
   ]
 }
