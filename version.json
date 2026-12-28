@@ -1,11 +1,11 @@
 {
-  "version": "6.6.2",
-  "buildId": "20261226-182844",
-  "releasedAt": "2026-12-26T18:28:44.745Z",
+  "version": "6.8.0",
+  "buildId": "20261228-220806",
+  "releasedAt": "2026-12-28T22:08:06.486Z",
   "highlights": [
-    "Reels Factory v6.6.2 (Non-Blocking Async): /reels/plan ตอบกลับใน < 10 วินาที ไม่บล็อก /health พร้อมแปลคีย์เวิร์ดไทย→อังกฤษอัตโนมัติ (Wikimedia/Pixabay/Pexels) และ User-Agent มาตรฐาน",
-    "Async Reels Render Pipeline (/reels/render/start + /reels/render/status): เชื่อมต่อ 3D Cyber Newsroom แสดง % และขั้นตอนสดภาษาไทย พร้อมปุ่มเปิดหน้าจอรอเมื่อรันเบื้องหลัง และบันทึก .mp4 ลง Output Vault อัตโนมัติ",
-    "อัปเกรดเสียงพากย์ไทยให้เสถียร 100%: edge-tts>=7.4.3 พร้อมระบบ retry อัตโนมัติและสำรองด้วย gTTS ภาษาไทยเมื่อ Microsoft WebSocket ปิดการเชื่อมต่อจาก IP คลาวด์",
-    "3D Visual Overdrive Boost: วงแหวน Astrolabe สว่างชัด 0.62–0.82 พร้อมวงแหวนฮาโล+ริบบิ้น+ดาวกลุ่มดาว, คริสตัล 12 ชิ้นเรืองแสงพร้อมขอบคมและแกนกลาง, ดาวตก 6 เส้นไล่สี, Shockwave 2 ชั้น + ประกายไฟ 52 ดวงตอนแตะ และแก้กรอบทอง THEME PREVIEW"
+    "Clean 4-Tab Opaque Navigation (สร้าง • ตัดต่อ & I2V • Reels • คลัง): แถบล่างทึบแสง #070B14 ไม่ซ้อนทับปุ่ม ย้ายเครื่องมือรองเข้าเมนู ☰ และคลังผลงานสะอาดแสดงทั้งรูปและวิดีโอ",
+    "Free Play Studio ($0 API บน Modal L40S): ตัดต่อภาพ 1–4 รูป (Qwen-Image-Edit-2511) + สร้างวิดีโอ Wan 2.1 I2V 14B (3–5 วิ) + อัปสเกล 2K/4K/60fps พร้อมแถบประวัติภาพย่อ",
+    "Private Studio Presets + History + Face Lock & GFPGAN Face Detailer: บันทึกพรอมต์/ชุดค่า LoRA ป้องกันด้วย PIN Hash เก็บประวัติหลายชิ้น ลบรายชิ้นหรือ Purge All ได้สะอาด และปุ่ม Face Detailer หลังสร้าง I2V",
+    "Pro Motion-Graphics Fast-Cut Reels + Strict ElevenLabs + Pro SFX 16 เสียง: ตัดไวขึ้น ~67% วิดีโอจริง พร้อมฟอนต์ไทยคมชัดไม่เพี้ยน, เสียง ElevenLabs Multilingual v2 เข้มงวดไม่แอบ fallback และแก้บั๊ก AI Music Studio (import random)"
   ]
 }
