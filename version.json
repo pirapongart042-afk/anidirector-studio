@@ -1,11 +1,10 @@
 {
-  "version": "6.8.0",
-  "buildId": "20261228-220806",
-  "releasedAt": "2026-12-28T22:08:06.486Z",
+  "version": "7.0.0-p1",
+  "buildId": "20261229-071754",
+  "releasedAt": "2026-12-29T07:17:54.316Z",
   "highlights": [
-    "Clean 4-Tab Opaque Navigation (สร้าง • ตัดต่อ & I2V • Reels • คลัง): แถบล่างทึบแสง #070B14 ไม่ซ้อนทับปุ่ม ย้ายเครื่องมือรองเข้าเมนู ☰ และคลังผลงานสะอาดแสดงทั้งรูปและวิดีโอ",
-    "Free Play Studio ($0 API บน Modal L40S): ตัดต่อภาพ 1–4 รูป (Qwen-Image-Edit-2511) + สร้างวิดีโอ Wan 2.1 I2V 14B (3–5 วิ) + อัปสเกล 2K/4K/60fps พร้อมแถบประวัติภาพย่อ",
-    "Private Studio Presets + History + Face Lock & GFPGAN Face Detailer: บันทึกพรอมต์/ชุดค่า LoRA ป้องกันด้วย PIN Hash เก็บประวัติหลายชิ้น ลบรายชิ้นหรือ Purge All ได้สะอาด และปุ่ม Face Detailer หลังสร้าง I2V",
-    "Pro Motion-Graphics Fast-Cut Reels + Strict ElevenLabs + Pro SFX 16 เสียง: ตัดไวขึ้น ~67% วิดีโอจริง พร้อมฟอนต์ไทยคมชัดไม่เพี้ยน, เสียง ElevenLabs Multilingual v2 เข้มงวดไม่แอบ fallback และแก้บั๊ก AI Music Studio (import random)"
+    "v7.0.0-p1 Hybrid Auto Workflow (Qwen-Image-Edit-2511 → FLUX.1-Kontext-dev): ปุ่ม Generate เดียวจบ 2 สเตจบน Modal L40S 48GB ($0 API) พร้อม Zero-OOM Full VRAM Clear ระหว่าง Stage 1/2 และ Stage 2/2",
+    "3-Mode Segmented Selector (Hybrid • Qwen only • Flux only) ทั้งใน Private Studio และ Play Studio พร้อมข้อความสถานะเรียลไทม์ 2 ขั้นตอนและรองรับบันทึก edit_mode ใน Config Presets",
+    "Health Check v7.0.0-p1 รายงานความพร้อมทั้ง qwen_image_edit และ flux_kontext_dev โดยคงฟีเจอร์เดิม v6.8.0 ครบ 100% (Kling 4.5, Reels + ElevenLabs + SFX 16/16, Wan 2.1 I2V, AI Music)"
   ]
 }
