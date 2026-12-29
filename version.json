@@ -1,10 +1,10 @@
 {
-  "version": "7.0.0-p2",
-  "buildId": "20261229-080359",
-  "releasedAt": "2026-12-29T08:03:59.898Z",
+  "version": "7.0.0-p3",
+  "buildId": "20261229-100029",
+  "releasedAt": "2026-12-29T10:00:29.621Z",
   "highlights": [
-    "v7.0.0-p2 Isolated Entertainment Backend (/api/ent/*): รันแบบ CPU-Only ($0 GPU, scaledown=60s, min_containers=0) แยกขาดจาก SLOT 01 (/outputs) และ Private Vault (SLOT 02) 100%",
-    "ฐานข้อมูล SQLite แยกเฉพาะ (/ent_data บน Modal Volume anidirector-ent-data) รองรับ Watchlist, Reading (มังงะ/มันฮวา/นิยาย) และ History พร้อม Real-Time Public API (AniList, Jikan, TVMaze, iTunes RSS, IMDb Suggest)",
-    "Health Check v7.0.0-p2 เพิ่มรายการตรวจ ent_backend (18/19 OK) โดยคงระบบเดิม v7.0.0-p1 ครบ 100% (Qwen → Flux Kontext Hybrid, Kling 4.5, Reels + ElevenLabs + SFX 16/16, Wan 2.1 I2V, AI Music)"
+    "v7.0.0-p3 Astral Twilight Living Nexus: วงล้อหลัก Master Celestial Wheel (SLOT 01 + SLOT 02 สถานะสด /api/ent/health) และวงล้อย่อย 8 โหมด พร้อม RIG_PRESETS[0..8] + DPR<=1.5",
+    "Mode 8 ใหม่: Crystal Upscale Lab ฟรีบน Modal L40S ($0 API) รองรับภาพสูงสุด 2K (2048px) และวิดีโอ 1080p (+60fps & -14 LUFS) พร้อม Batch Queue และแกลเลอรีครบวงจร",
+    "บันทึกค่าเริ่มต้น Face Lock / Face Detailer แยกคีย์ขาดจากกันระหว่าง Play Studio กับ Private Studio พร้อมแก้ 3 บั๊ก UI (SFX ready count จริง, ElevenLabs select อ่านครบ, Toast ด้านล่างไม่บัง Header)"
   ]
 }
