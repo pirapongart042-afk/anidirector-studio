@@ -1,9 +1,9 @@
 {
-  "version": "7.0.0-p3.7",
-  "buildId": "20261229-183758",
-  "releasedAt": "2026-12-29T18:37:58.323Z",
+  "version": "7.1.0",
+  "buildId": "20261229-225845",
+  "releasedAt": "2026-12-29T22:58:45.762Z",
   "highlights": [
-    "v7.0.0-p3.7 Complete 1:1 Verbatim Port: ครบทั้ง 15 WebGL/Canvas IDs และ 36+ @keyframes จากต้นแบบ พร้อม Luxury Hardware Audio Suite, 5.65s Stardust Gear Morph, 6.95s Gargantua BH Warp (กดปุ่มเองไม่เด้งออกอัตโนมัติ), 2.35s Routing Pause, 2.2s Solar Orrery Atmospheric Warp Dive",
+    "v7.1.0 Final Complete Release: แก้ 4 บั๊กจริงบน Android (#routingBanner ไม่ทับลูกแก้ว, Solar Orrery ดึงภาพ/เฟรมวิดีโอจริงจาก /outputs, แก้จอขาวเมื่อกลับจาก Screening Room, หลุมดำเชื่อม Gemini Bridge จริง 100% ไร้ Mock), เปิดใช้งาน SLOT 02 Entertainment Cinema Hub (CPU-Only $0 GPU) และ v7.1 Multi-Source Manga Hub + ตู้ส่วนตัว 8 ช่องล็อก PIN + AI Typesetter ภาษาไทย (ครบ 16/16 Canvas, 39/39 Keyframes, 74/74 HTML IDs)",
     "ผสาน Overlay เต็มระบบ: Cryptex PIN Matrix (#pinInput readOnly), Gargantua Ignition + 5.65s Supernova (มีโหมดพรีวิวฟรี ฿0), Neural Pre-Flight Routing Cinema (Probe จริง), Silk-Veil Particle Brain Build Telemetry, Celestial Screening Room & MultiImageUploader",
     "คงความเข้ากันได้ Modal L40S (v7.0.0-p3) และ CPU-Only /api/ent/* ครบทั้ง 8 โหมด + ปรับปรุงมือถือ 390×844 (คืนเวลา .mode-panel 1.35s, แก้ .kicker-row/.orr-top-row ไม่ตัดคำ, ซ้อน 1-col .wallet-dual-grid และล็อก phone-sim absolute overlays)"
   ]
