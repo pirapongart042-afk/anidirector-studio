@@ -1,7 +1,7 @@
 {
   "version": "7.0.0-p3",
-  "buildId": "20261229-100029",
-  "releasedAt": "2026-12-29T10:00:29.621Z",
+  "buildId": "20261229-101012",
+  "releasedAt": "2026-12-29T10:10:12.723Z",
   "highlights": [
     "v7.0.0-p3 Astral Twilight Living Nexus: วงล้อหลัก Master Celestial Wheel (SLOT 01 + SLOT 02 สถานะสด /api/ent/health) และวงล้อย่อย 8 โหมด พร้อม RIG_PRESETS[0..8] + DPR<=1.5",
     "Mode 8 ใหม่: Crystal Upscale Lab ฟรีบน Modal L40S ($0 API) รองรับภาพสูงสุด 2K (2048px) และวิดีโอ 1080p (+60fps & -14 LUFS) พร้อม Batch Queue และแกลเลอรีครบวงจร",
