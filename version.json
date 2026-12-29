@@ -1,10 +1,10 @@
 {
-  "version": "7.0.0-p3",
-  "buildId": "20261229-101012",
-  "releasedAt": "2026-12-29T10:10:12.723Z",
+  "version": "7.0.0-p3.5",
+  "buildId": "20261229-130455",
+  "releasedAt": "2026-12-29T13:04:55.181Z",
   "highlights": [
-    "v7.0.0-p3 Astral Twilight Living Nexus: วงล้อหลัก Master Celestial Wheel (SLOT 01 + SLOT 02 สถานะสด /api/ent/health) และวงล้อย่อย 8 โหมด พร้อม RIG_PRESETS[0..8] + DPR<=1.5",
-    "Mode 8 ใหม่: Crystal Upscale Lab ฟรีบน Modal L40S ($0 API) รองรับภาพสูงสุด 2K (2048px) และวิดีโอ 1080p (+60fps & -14 LUFS) พร้อม Batch Queue และแกลเลอรีครบวงจร",
-    "บันทึกค่าเริ่มต้น Face Lock / Face Detailer แยกคีย์ขาดจากกันระหว่าง Play Studio กับ Private Studio พร้อมแก้ 3 บั๊ก UI (SFX ready count จริง, ElevenLabs select อ่านครบ, Toast ด้านล่างไม่บัง Header)"
+    "v7.0.0-p3.5 True Open-HUD Visual Parity 100%: ลอกหน้าตา/CSS/3D จาก anidirector_v7_open_hud.html ครบทุกจุด (Floating .top-bar, ลูกแก้วคลี่ Command Bar + Crown Gear, วงล้อทรงกลม Master/Sub 8 ลูก, แผ่นกระจก .mode-panel พร้อม ✦ ชม 3D, Solar Orrery 3D Vault จาก /outputs จริง, Black Hole Chat-Bridge, .bottom-bar 0..8)",
+    "คงการเชื่อมต่อ Modal L40S (v7.0.0-p3, 19/20 OK) และ CPU-Only /api/ent/* ครบทั้ง 8 โหมด + โหมดลับ PIN + Mode 8 Crystal Upscale Lab (.ups-*) + แยกคีย์ Prefs Play/Private",
+    "เก็บครบ 3 จุดเล็ก: textarea resize: none !important + Auto-Grow ทั้งแอป, Toast อยู่ล่างเหนือ .bottom-bar ทั้งหมด, ป้าย SLOT 02 บรรทัดเดียวไม่ขึ้นบรรทัดใหม่ และ Mobile Zero-Blur (backdrop-filter: none <900px)"
   ]
 }
