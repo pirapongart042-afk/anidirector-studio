@@ -1,10 +1,10 @@
 {
-  "version": "7.0.0-p3.6",
-  "buildId": "20261229-145410",
-  "releasedAt": "2026-12-29T14:54:10.648Z",
+  "version": "7.0.0-p3.7",
+  "buildId": "20261229-182716",
+  "releasedAt": "2026-12-29T18:27:16.228Z",
   "highlights": [
-    "v7.0.0-p3.6 Prototype-First 1:1 Shell & 5 Fixes: Solar Orrery IMAX 3D (boiling Sun + nebula + runic seals + aura + wisps + reticle) จาก /outputs จริง, Arcane Dial Drag + Inertia + Clearance + Tether/Ripples, Private Studio ทึบแสงซ่อนพื้นหลัง + แก้ปุ่มบันทึก/สร้างไม่ตัดคำ, Mode 5 poster + .step-dots ลื่น, ปุ่มสลับ มือถือ/เว็บ บนเดสก์ท็อป, 3D Stardust Gear & Big Bang Burst",
-    "คงการเชื่อมต่อ Modal L40S (v7.0.0-p3, 19/20 OK) และ CPU-Only /api/ent/* ครบทั้ง 8 โหมด + โหมดลับ PIN + Mode 8 Crystal Upscale Lab (.ups-*) + แยกคีย์ Prefs Play/Private",
-    "เก็บครบ 3 จุดเล็ก: textarea resize: none !important + Auto-Grow ทั้งแอป, Toast อยู่ล่างเหนือ .bottom-bar ทั้งหมด, ป้าย SLOT 02 บรรทัดเดียวไม่ขึ้นบรรทัดใหม่ และ Mobile Zero-Blur (backdrop-filter: none <900px)"
+    "v7.0.0-p3.7 Complete 1:1 Verbatim Port: ครบทั้ง 15 WebGL/Canvas IDs และ 36+ @keyframes จากต้นแบบ พร้อม Luxury Hardware Audio Suite, 5.65s Stardust Gear Morph, 6.95s Gargantua BH Warp (กดปุ่มเองไม่เด้งออกอัตโนมัติ), 2.35s Routing Pause, 2.2s Solar Orrery Atmospheric Warp Dive",
+    "ผสาน Overlay เต็มระบบ: Cryptex PIN Matrix (#pinInput readOnly), Gargantua Ignition + 5.65s Supernova (มีโหมดพรีวิวฟรี ฿0), Neural Pre-Flight Routing Cinema (Probe จริง), Silk-Veil Particle Brain Build Telemetry, Celestial Screening Room & MultiImageUploader",
+    "คงความเข้ากันได้ Modal L40S (v7.0.0-p3) และ CPU-Only /api/ent/* ครบทั้ง 8 โหมด + ปรับปรุงมือถือ 390×844 (คืนเวลา .mode-panel 1.35s, แก้ .kicker-row/.orr-top-row ไม่ตัดคำ, ซ้อน 1-col .wallet-dual-grid และล็อก phone-sim absolute overlays)"
   ]
 }
