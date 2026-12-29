@@ -1,10 +1,10 @@
 {
-  "version": "7.0.0-p1",
-  "buildId": "20261229-071754",
-  "releasedAt": "2026-12-29T07:17:54.316Z",
+  "version": "7.0.0-p2",
+  "buildId": "20261229-080359",
+  "releasedAt": "2026-12-29T08:03:59.898Z",
   "highlights": [
-    "v7.0.0-p1 Hybrid Auto Workflow (Qwen-Image-Edit-2511 → FLUX.1-Kontext-dev): ปุ่ม Generate เดียวจบ 2 สเตจบน Modal L40S 48GB ($0 API) พร้อม Zero-OOM Full VRAM Clear ระหว่าง Stage 1/2 และ Stage 2/2",
-    "3-Mode Segmented Selector (Hybrid • Qwen only • Flux only) ทั้งใน Private Studio และ Play Studio พร้อมข้อความสถานะเรียลไทม์ 2 ขั้นตอนและรองรับบันทึก edit_mode ใน Config Presets",
-    "Health Check v7.0.0-p1 รายงานความพร้อมทั้ง qwen_image_edit และ flux_kontext_dev โดยคงฟีเจอร์เดิม v6.8.0 ครบ 100% (Kling 4.5, Reels + ElevenLabs + SFX 16/16, Wan 2.1 I2V, AI Music)"
+    "v7.0.0-p2 Isolated Entertainment Backend (/api/ent/*): รันแบบ CPU-Only ($0 GPU, scaledown=60s, min_containers=0) แยกขาดจาก SLOT 01 (/outputs) และ Private Vault (SLOT 02) 100%",
+    "ฐานข้อมูล SQLite แยกเฉพาะ (/ent_data บน Modal Volume anidirector-ent-data) รองรับ Watchlist, Reading (มังงะ/มันฮวา/นิยาย) และ History พร้อม Real-Time Public API (AniList, Jikan, TVMaze, iTunes RSS, IMDb Suggest)",
+    "Health Check v7.0.0-p2 เพิ่มรายการตรวจ ent_backend (18/19 OK) โดยคงระบบเดิม v7.0.0-p1 ครบ 100% (Qwen → Flux Kontext Hybrid, Kling 4.5, Reels + ElevenLabs + SFX 16/16, Wan 2.1 I2V, AI Music)"
   ]
 }
