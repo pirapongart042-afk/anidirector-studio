@@ -1,7 +1,7 @@
 {
   "version": "7.0.0-p3.7",
-  "buildId": "20261229-182716",
-  "releasedAt": "2026-12-29T18:27:16.228Z",
+  "buildId": "20261229-183758",
+  "releasedAt": "2026-12-29T18:37:58.323Z",
   "highlights": [
     "v7.0.0-p3.7 Complete 1:1 Verbatim Port: ครบทั้ง 15 WebGL/Canvas IDs และ 36+ @keyframes จากต้นแบบ พร้อม Luxury Hardware Audio Suite, 5.65s Stardust Gear Morph, 6.95s Gargantua BH Warp (กดปุ่มเองไม่เด้งออกอัตโนมัติ), 2.35s Routing Pause, 2.2s Solar Orrery Atmospheric Warp Dive",
     "ผสาน Overlay เต็มระบบ: Cryptex PIN Matrix (#pinInput readOnly), Gargantua Ignition + 5.65s Supernova (มีโหมดพรีวิวฟรี ฿0), Neural Pre-Flight Routing Cinema (Probe จริง), Silk-Veil Particle Brain Build Telemetry, Celestial Screening Room & MultiImageUploader",
