@@ -1,10 +1,10 @@
 {
-  "version": "7.1.0",
-  "buildId": "20261229-225845",
-  "releasedAt": "2026-12-29T22:58:45.762Z",
+  "version": "7.1.1",
+  "buildId": "20261230-120357",
+  "releasedAt": "2026-12-30T12:03:57.123Z",
   "highlights": [
-    "v7.1.0 Final Complete Release: แก้ 4 บั๊กจริงบน Android (#routingBanner ไม่ทับลูกแก้ว, Solar Orrery ดึงภาพ/เฟรมวิดีโอจริงจาก /outputs, แก้จอขาวเมื่อกลับจาก Screening Room, หลุมดำเชื่อม Gemini Bridge จริง 100% ไร้ Mock), เปิดใช้งาน SLOT 02 Entertainment Cinema Hub (CPU-Only $0 GPU) และ v7.1 Multi-Source Manga Hub + ตู้ส่วนตัว 8 ช่องล็อก PIN + AI Typesetter ภาษาไทย (ครบ 16/16 Canvas, 39/39 Keyframes, 74/74 HTML IDs)",
-    "ผสาน Overlay เต็มระบบ: Cryptex PIN Matrix (#pinInput readOnly), Gargantua Ignition + 5.65s Supernova (มีโหมดพรีวิวฟรี ฿0), Neural Pre-Flight Routing Cinema (Probe จริง), Silk-Veil Particle Brain Build Telemetry, Celestial Screening Room & MultiImageUploader",
-    "คงความเข้ากันได้ Modal L40S (v7.0.0-p3) และ CPU-Only /api/ent/* ครบทั้ง 8 โหมด + ปรับปรุงมือถือ 390×844 (คืนเวลา .mode-panel 1.35s, แก้ .kicker-row/.orr-top-row ไม่ตัดคำ, ซ้อน 1-col .wallet-dual-grid และล็อก phone-sim absolute overlays)"
+    "v7.1.1 Real Live SLOT 02 & Universal Pipeline: ซิงก์ซีรีส์ อนิเมะ หนัง (2025–2026) และมังงะ 5 แหล่งแยกขาด (MangaDex, MANGA Plus, WEBTOON, Comick, MangaUpdates) ผ่าน CPU-Only $0 GPU พร้อม SSRF-guarded Image/Stream Proxy, ลบป้าย 1 EP ออกจากหนัง, เครื่องเล่นวิดีโอจริง (hls.js + MP4 + Tap-to-Toggle ↺ 10 / ⏸▶ / 10 ↻) และอ่านมังงะจริงเต็มตอน (ลบแผงจำลอง Frieren ออกทั้งหมด)",
+    "Universal v7 Generation Pipeline: เชื่อมทุกโหมด (2, 3, 4, 6, 7, 8) เข้า #routingCinemaOverlay -> #buildCinemaOverlay (Mode 2 ข้ามไป Ignition/Supernova แล้วเข้า Build Telemetry) พร้อมปุ่ม Cancel, ตัวจับเวลา MM:SS, Log จริง และถอดหน้าจอ ThreeWaitingSanctuary รุ่นเก่าออกทั้งหมด",
+    "Modal L40S Consecutive AI Music Fix & Android Audio Sync: แก้ error \"open files preventing the operation\" ด้วย _safe_model_volume_reload + พรีโหลด AudioBuffer ถอดรหัสล่วงหน้า 8 SFX (<5ms latency), fadeOutActiveSfx(0.22), ล็อก rAF frame-zero และปรับพื้นหลังทึบ #050814 ครบทั้งหน้า 390×844 (16/16 Canvas, 39/39 Keyframes, 74/74 SLOT 02 IDs)"
   ]
 }
